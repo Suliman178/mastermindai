@@ -1,0 +1,202 @@
+{
+  "ranAt": "2026-07-02T19:54:26.010Z",
+  "checks": {
+    "counts": {
+      "chatgpt": {
+        "expected": 91,
+        "actual": 91
+      },
+      "claude": {
+        "expected": 73,
+        "actual": 73
+      },
+      "gemini": {
+        "expected": 50,
+        "actual": 50
+      },
+      "midjourney": {
+        "expected": 45,
+        "actual": 45
+      },
+      "ai-video": {
+        "expected": 28,
+        "actual": 28
+      },
+      "grok": {
+        "expected": 26,
+        "actual": 26
+      },
+      "perplexity": {
+        "expected": 26,
+        "actual": 26
+      },
+      "openweight": {
+        "expected": 25,
+        "actual": 25
+      },
+      "replit": {
+        "expected": 25,
+        "actual": 25
+      },
+      "lovable": {
+        "expected": 25,
+        "actual": 25
+      },
+      "cursor": {
+        "expected": 25,
+        "actual": 25
+      },
+      "foundations": {
+        "expected": 24,
+        "actual": 24
+      },
+      "operator": {
+        "expected": 23,
+        "actual": 23
+      }
+    },
+    "lesson counts match the brief's table (sum 486)": {
+      "ok": true,
+      "detail": "total 486"
+    },
+    "every quiz is 7 questions × 4 options × exactly one ✅": {
+      "ok": false,
+      "detail": "14 deviations (all named in report)"
+    },
+    "every lesson has separate Lesson Text AND Audio Script fields": {
+      "ok": true
+    },
+    "integritySample": [
+      "chatgpt/Lesson-04-Give-ChatGPT-A-Role.md: 3251 words (= source)",
+      "chatgpt/Lesson-11-Blog-Post-SEO.md: 10157 words (= source)",
+      "chatgpt/Lesson-25-Big-Decisions-Thinking-Partner.md: 3852 words (= source)",
+      "chatgpt/Lesson-48-Lifetime-Learning.md: 3793 words (= source)",
+      "claude/Lesson-01-What-Makes-Claude-Different.md: 3637 words (= source)",
+      "claude/Lesson-32-What-Claude-Code-Is.md: 3212 words (= source)",
+      "claude/Lesson-35-Claude-Excel-PowerPoint.md: 2895 words (= source)",
+      "claude/Lesson-38-MCP-Connectors.md: 3177 words (= source)",
+      "claude/Lesson-58-API-For-Non-Developers.md: 3357 words (= source)",
+      "midjourney/Lesson-03-Understanding-Results.md: 2898 words (= source)",
+      "midjourney/Lesson-20-Character-Series.md: 2808 words (= source)",
+      "ai-video/Lesson-09-Motion-Control.md: 2879 words (= source)",
+      "ai-video/Lesson-19-Sora-Deep-Dive.md: 2744 words (= source)",
+      "ai-video/Lesson-20-Kling-Deep-Dive.md: 2944 words (= source)",
+      "grok/Lesson-03-Think-Mode-BigBrain.md: 3092 words (= source)",
+      "grok/Lesson-04-DeepSearch.md: 3018 words (= source)",
+      "perplexity/Lesson-09-Deep-Research.md: 2710 words (= source)",
+      "openweight/Lesson-05-Module1-Capstone.md: 3007 words (= source)",
+      "openweight/Lesson-22-Staying-Current.md: 3085 words (= source)",
+      "openweight/Lesson-24-Complete-Practitioner.md: 3130 words (= source)",
+      "replit/Lesson-03-First-App.md: 2887 words (= source)",
+      "replit/Lesson-13-APIs-External-Services.md: 2844 words (= source)",
+      "lovable/Lesson-13-File-Storage.md: 3049 words (= source)",
+      "lovable/Lesson-20-Module4-Capstone.md: 3039 words (= source)",
+      "cursor/Lesson-13-Cursorrules-Team-Conventions.md: 2154 words (= source)"
+    ],
+    "no truncation — sha256(content) === sha256(source) for every file": {
+      "ok": true,
+      "detail": "486 files compared byte-for-byte"
+    },
+    "finalLessons": [
+      "chatgpt/Lesson-91-Complete-User.md: 24 read / 21 listen cards, final card type \"next-lesson\" (Course complete)",
+      "claude/Lesson-72-Complete-User.md: 26 read / 21 listen cards, final card type \"next-lesson\" (Course complete)",
+      "gemini/Lesson-50-Complete-User.md: 24 read / 20 listen cards, final card type \"next-lesson\" (Course complete)",
+      "midjourney/Lesson-45-Complete-User.md: 25 read / 20 listen cards, final card type \"next-lesson\" (Course complete)",
+      "ai-video/Lesson-30-Product-Demonstrations.md: 25 read / 21 listen cards, final card type \"next-lesson\" (Course complete)",
+      "grok/Lesson-25-Course-Finale.md: 25 read / 21 listen cards, final card type \"next-lesson\" (Course complete)",
+      "perplexity/Lesson-26-Beyond-Perplexity.md: 24 read / 22 listen cards, final card type \"next-lesson\" (Course complete)",
+      "openweight/Lesson-25-Course-Finale.md: 27 read / 22 listen cards, final card type \"next-lesson\" (Course complete)",
+      "replit/Lesson-25-Course-Finale.md: 25 read / 21 listen cards, final card type \"next-lesson\" (Course complete)",
+      "lovable/Lesson-25-Course-Finale.md: 25 read / 21 listen cards, final card type \"next-lesson\" (Course complete)",
+      "cursor/Lesson-25-Final-Capstone.md: 22 read / 18 listen cards, final card type \"next-lesson\" (Course complete)",
+      "foundations/Lesson-24-Course-Finale.md: 24 read / 21 listen cards, final card type \"next-lesson\" (Course complete)",
+      "operator/Lesson-23-Assessment-Plan-Generator.md: 25 read / 19 listen cards, final card type \"next-lesson\" (Module complete)"
+    ],
+    "final lesson of every course parses (incl. Course/Track Complete variants)": {
+      "ok": true
+    },
+    "crossRefs": {
+      "found": 11307,
+      "outOfRange": 6
+    },
+    "cross-lesson references preserved (byte-identical) and in-range": {
+      "ok": false,
+      "detail": "11307 references scanned, 6 out-of-range (named)"
+    },
+    "quizShuffle": {
+      "lesson": "chatgpt/Lesson-01-Why-99-Percent-Get-Weak-Results.md",
+      "renders": [
+        {
+          "order": "ChatGPT copies the style | ChatGPT mirrors the pers | ChatGPT reflects the qua | ChatGPT repeats your que",
+          "correctLetter": "C",
+          "correctText": "ChatGPT reflects the quality of the instruction "
+        },
+        {
+          "order": "ChatGPT mirrors the pers | ChatGPT copies the style | ChatGPT repeats your que | ChatGPT reflects the qua",
+          "correctLetter": "D",
+          "correctText": "ChatGPT reflects the quality of the instruction "
+        },
+        {
+          "order": "ChatGPT mirrors the pers | ChatGPT reflects the qua | ChatGPT copies the style | ChatGPT repeats your que",
+          "correctLetter": "B",
+          "correctText": "ChatGPT reflects the quality of the instruction "
+        }
+      ]
+    },
+    "quiz options shuffle per render; correct answer tracked by identity, not position": {
+      "ok": true,
+      "detail": "3 renders → 3 distinct orders, correct letter landed on C, D, B"
+    },
+    "readVsListen": [
+      {
+        "lesson": "chatgpt/Lesson-01-Why-99-Percent-Get-Weak-Results.md",
+        "readStarts": "You have been using ChatGPT wrong. And it is not your fault. Nobody ta",
+        "listenStarts": "You have been using ChatGPT wrong. And it is not your fault. Nobody ta",
+        "distinct": true
+      },
+      {
+        "lesson": "foundations/Lesson-01-Specification.md",
+        "readStarts": "This isn't really a lesson about AI. It's a lesson about a problem tha",
+        "listenStarts": "This isn't really a lesson about AI. It's about a problem that's exist",
+        "distinct": true
+      },
+      {
+        "lesson": "operator/Lesson-01-Review-Categorizer.md",
+        "readStarts": "A business owner has 500 reviews. They know, vaguely, that \"some peopl",
+        "listenStarts": "A business owner has 500 reviews. They know, vaguely, that some people",
+        "distinct": true
+      },
+      {
+        "lesson": "grok/Lesson-01-What-Grok-Is.md",
+        "readStarts": "Most AI chatbots were built to be useful for everything. Grok was buil",
+        "listenStarts": "Most AI chatbots were built to be useful for everything. Grok was buil",
+        "distinct": true
+      }
+    ],
+    "read deck (Lesson Text) ≠ listen deck (Audio Script) — sampled 4 courses": {
+      "ok": true
+    }
+  },
+  "deviations": [
+    "chatgpt/Lesson-05-Chain-Of-Thought-Mastery.md: 0 questions",
+    "chatgpt/Lesson-06-Real-Time-Feedback.md: 0 questions",
+    "chatgpt/Lesson-07-Negative-Prompting.md: 0 questions",
+    "chatgpt/Lesson-08-Self-Challenging.md: 0 questions",
+    "lovable/Lesson-12-Payments-Stripe.md Q3: 3 options",
+    "lovable/Lesson-12-Payments-Stripe.md Q4: 3 options",
+    "lovable/Lesson-12-Payments-Stripe.md Q5: 3 options",
+    "lovable/Lesson-14-GitHub-Sync-Handoff.md Q3: 3 options",
+    "lovable/Lesson-15-Module3-Capstone.md Q3: 3 options",
+    "lovable/Lesson-15-Module3-Capstone.md Q6: 3 options",
+    "lovable/Lesson-16-Integrations.md Q5: 3 options",
+    "lovable/Lesson-17-Claude-MCP.md Q6: 3 options",
+    "lovable/Lesson-20-Module4-Capstone.md Q3: 3 options",
+    "cursor/Lesson-01-What-Cursor-Is.md Q3: 3 options",
+    "claude/Lesson-33-First-Project-Claude-Code.md references Lesson 75 (not a lesson in this course)",
+    "claude/Lesson-34-Claude-in-Chrome-Security.md references Lesson 77 (not a lesson in this course)",
+    "ai-video/Lesson-03-Control-Gap.md references Lesson 1 (not a lesson in this course)",
+    "ai-video/Lesson-05-First-Real-Clip.md references Lesson 2 (not a lesson in this course)",
+    "ai-video/Lesson-05-First-Real-Clip.md references Lesson 1 (not a lesson in this course)",
+    "ai-video/Lesson-12-Limits-Of-Control.md references Lesson 1 (not a lesson in this course)"
+  ]
+}

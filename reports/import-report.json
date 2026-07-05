@@ -1,0 +1,41 @@
+{
+  "ranAt": "2026-07-03T13:29:25.083Z",
+  "mode": "apply",
+  "source": "C:/Users/sulim/OneDrive/Desktop/AI/13 AI",
+  "courses": {
+    "chatgpt": {
+      "folder": "ChatGPT-Mastery",
+      "files": 91,
+      "added": [],
+      "updated": [
+        "Lesson-82-Advanced-Custom-Instructions.md",
+        "Lesson-83-Canvas.md",
+        "Lesson-84-Advanced-Data-Analysis.md",
+        "Lesson-85-GPT-Builder.md",
+        "Lesson-86-Prompt-Chaining.md",
+        "Lesson-87-Reasoning-Models.md",
+        "Lesson-88-Developer-Workflow.md",
+        "Lesson-89-Advanced-Voice-Mode.md",
+        "Lesson-90-Module9-Capstone.md",
+        "Lesson-91-Complete-User.md"
+      ],
+      "unchanged": 81,
+      "pruned": [],
+      "errors": [],
+      "warnings": [
+        "Lesson-05-Chain-Of-Thought-Mastery.md: quiz has 0 questions (expected 7)",
+        "Lesson-06-Real-Time-Feedback.md: quiz has 0 questions (expected 7)",
+        "Lesson-07-Negative-Prompting.md: quiz has 0 questions (expected 7)",
+        "Lesson-08-Self-Challenging.md: quiz has 0 questions (expected 7)"
+      ]
+    }
+  },
+  "totals": {
+    "added": 0,
+    "updated": 10,
+    "unchanged": 81,
+    "pruned": 0,
+    "errors": 0,
+    "warnings": 4
+  }
+}
